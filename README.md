@@ -15,6 +15,23 @@ Nerd Font icons use Unicode Private Use Area codepoints (`U+E000–U+F8FF`, `U+F
 
 Reload any page — icons render.
 
+## Verify it works
+
+This page is the test: the glyphs below are real Nerd Font characters. With the script active you should see icons; without it (or without a Nerd Font installed) they render as empty boxes:
+
+| Glyph | Codepoint | Name |
+| ----- | --------- | ---- |
+| | U+E0B0 | powerline arrow |
+| | U+F015 | home |
+| | U+F09B | GitHub |
+| | U+F121 | code |
+| | U+F418 | git branch |
+|󰘨 | U+F0628 | git branch (v3 codepoint) |
+| | U+E725 | Vim |
+| | U+F00C | check |
+
+(All glyphs verified to exist in Symbols Nerd Font.)
+
 ## Notes
 
 - Zero network requests; it only uses fonts installed locally.
